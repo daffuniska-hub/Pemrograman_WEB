@@ -65,4 +65,5 @@ Kelas : 3A REG TI BJB
 6. untuk mengisi ruang kosong jadi footer akan tetap dibawah, jika dihapus footer akan ada di atas
  
 ## Kesimpulan 
-(3–5 kalimat: apa yang dipelajari dan kendala yang dihadapi) 
+kebingungan disaat melihat ukuran kotak yang berubah saat mengubah ukuran kotak yang lain dan apa yang harus dilakukan
+
